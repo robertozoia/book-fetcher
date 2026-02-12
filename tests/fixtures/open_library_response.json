@@ -1,0 +1,16 @@
+{
+  "numFound": 1,
+  "docs": [
+    {
+      "title": "Bird by Bird",
+      "author_name": ["Anne Lamott"],
+      "isbn": ["9780385480017", "0385480016"],
+      "publisher": ["Anchor Books"],
+      "first_publish_year": 1994,
+      "number_of_pages_median": 239,
+      "subject": ["Writing", "Authorship", "Creative writing"],
+      "language": ["eng"],
+      "cover_edition_key": "OL7826827M"
+    }
+  ]
+}

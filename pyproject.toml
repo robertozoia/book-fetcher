@@ -1,0 +1,26 @@
+[project]
+name = "book-fetcher"
+version = "0.1.0"
+description = "CLI tool to fetch book metadata and output structured YAML"
+requires-python = ">=3.12"
+dependencies = [
+    "requests",
+    "pyyaml",
+    "click",
+]
+
+[project.optional-dependencies]
+llm = ["litellm"]
+
+[project.scripts]
+book-fetcher = "book_fetcher.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-mock",
+]
